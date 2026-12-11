@@ -31,7 +31,7 @@
                 <x-admin.input name="privacy_updated_at" label="Last updated" type="date" :value="$settings->all()['privacy_updated_at']" class="max-w-xs" />
                 <x-admin.textarea name="privacy_content" label="Content" :value="$settings->all()['privacy_content']" rows="18" mono />
             </x-admin.panel>
-            <x-admin.panel title="Terms of use" description="Markdown is supported. HTML is removed for safety.">
+            <x-admin.panel title="Terms & Conditions" description="Markdown is supported. HTML is removed for safety.">
                 <x-admin.input name="terms_updated_at" label="Last updated" type="date" :value="$settings->all()['terms_updated_at']" class="max-w-xs" />
                 <x-admin.textarea name="terms_content" label="Content" :value="$settings->all()['terms_content']" rows="18" mono />
             </x-admin.panel>

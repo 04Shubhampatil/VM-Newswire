@@ -50,7 +50,7 @@
             <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-[13px]">
                 <p>&copy; {{ now()->year }} {{ $site->get('company_name') }}. All rights reserved.</p>
                 <a href="{{ route('privacy') }}" class="site-footer-link transition">Privacy Policy</a>
-                <a href="{{ route('terms') }}" class="site-footer-link transition">Terms of Use</a>
+                <a href="{{ route('terms') }}" class="site-footer-link transition">Terms &amp; Conditions</a>
             </div>
             <ul class="flex items-center gap-2.5" aria-label="Social media">
                 @foreach ($socials as $social)
